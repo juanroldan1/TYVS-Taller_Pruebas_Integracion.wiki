@@ -1,0 +1,17 @@
+# Integrantes del equipo
+
+Taller: Pruebas de Integración y Sistema
+Curso: Testing y Validación de Software
+Programa: Maestría en Ingeniería de Software
+Universidad: Universidad de La Sabana
+Año: 2025
+
+---
+
+Nombre completo: Juan David Sanchez Roldán
+Correo institucional: [Juansanrol@unisabana.edu.co]
+
+Nombre completo: [Yuly dayana Rodriguez salcedo]
+Correo institucional: [yulirosa@unisabana.edu.co]
+Nombre completo: [Brayan Presiga sepulveda]
+Correo institucional: [brayanprse@unisabana.edu.co]
